@@ -57,7 +57,9 @@ export default function Works() {
             <a href="https://sensirion.com/products/catalog/SCD40">SCD40</a> CO2
             sensor and a{' '}
             <a href="https://docs.m5stack.com/en/core/stamp_c3u">M5Stamp C3U</a>
-            .
+            . Supports{' '}
+            <a href="https://csa-iot.org/all-solutions/matter/">Matter</a> over
+            Wi-Fi.
           </p>
         </Work>
         <Work
