@@ -1,5 +1,6 @@
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { cloudflare } from '@cloudflare/vite-plugin'
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 import { noscriptPlugin } from './lib/plugins/noscriptPlugin.ts'
@@ -11,7 +12,7 @@ export default defineConfig(() => {
   const mixins = new Map()
   return {
     appType: 'custom',
-    plugins: [noscriptPlugin(), ssgPlugin(), react()],
+    plugins: [noscriptPlugin(), ssgPlugin(), react(), cloudflare()],
     environments: {
       server: {},
     },
